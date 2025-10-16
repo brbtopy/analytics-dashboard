@@ -1,0 +1,32 @@
+{
+  "analytics": {
+    "metrics": {
+      "revenue": 125430,
+      "users": 2847,
+      "conversionRate": 3.2,
+      "bounceRate": 45.8
+    },
+    "timeSeries": [
+      { "date": "2024-01-01", "value": 12000, "label": "Revenue" },
+      { "date": "2024-01-02", "value": 15000, "label": "Revenue" },
+      { "date": "2024-01-03", "value": 18000, "label": "Revenue" },
+      { "date": "2024-01-04", "value": 22000, "label": "Revenue" },
+      { "date": "2024-01-05", "value": 19000, "label": "Revenue" },
+      { "date": "2024-01-06", "value": 25000, "label": "Revenue" },
+      { "date": "2024-01-07", "value": 28000, "label": "Revenue" }
+    ],
+    "categories": [
+      { "name": "Desktop", "value": 45, "percentage": 45 },
+      { "name": "Mobile", "value": 35, "percentage": 35 },
+      { "name": "Tablet", "value": 20, "percentage": 20 }
+    ],
+    "userGrowth": [
+      { "month": "Jan", "users": 1200 },
+      { "month": "Feb", "users": 1450 },
+      { "month": "Mar", "users": 1680 },
+      { "month": "Apr", "users": 1920 },
+      { "month": "May", "users": 2100 },
+      { "month": "Jun", "users": 2400 }
+    ]
+  }
+}
